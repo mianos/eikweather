@@ -15,6 +15,14 @@ CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
 # behind an e-paper panel is a feature.
 CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_160=y
 
+# --- web server ---
+# mianesp's webserver sizes its task stack here. The default is 4096, which is
+# not enough for /healthz on this board: that handler builds a ~2 KB JSON object
+# and reads the panel's counters, and on 4 KB the request dies with no reply
+# (small routes like a 404 still work, which is what makes it look like the
+# server is hung). 8192 with room to spare.
+CONFIG_WEBSERVER_TASK_STACK_SIZE=8192
+
 # --- power management / heat ---
 # This board is mains powered, so this is about running COOLER behind the panel,
 # not about runtime. Measured: the panel refreshes for 24.6 s once every ~10.6 min
