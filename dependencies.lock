@@ -17,7 +17,7 @@ dependencies:
       type: service
     version: 2.1.0
   espressif/mqtt:
-    component_hash: fb18bc3b65aa8c94693a9811ffc322cca8a65d92d5ec84983d3e385080e3969c
+    component_hash: ffe3c2866ca7c7db72b93ce6103026036ad21f6fa6efe03ae68d054f2cc4e18d
     dependencies:
     - name: idf
       require: private
@@ -25,7 +25,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.1.0
+    version: 1.2.0
   espressif/network_provisioning:
     component_hash: 870326549f936b1c1b7afbaedcecb6b11018f01692348c6b64c142ed8655d168
     dependencies:
@@ -50,22 +50,22 @@ dependencies:
     - name: espressif/cjson
       version: '*'
     source:
-      git: git@github.com:mianos/mianesp.git
+      git: https://github.com/mianos/mianesp.git
       path: components/jsonwrapper
       type: git
-    version: c0bf254445115317716cd5e8b4ab6560055ba952
+    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
   mqttwrapper:
-    component_hash: e7a6ee6b982b87b1681433cec127a8b64c03dc175bfd33b400e9eced1ef4666f
+    component_hash: 79ca3fab83dd73affdc3b52fd276757ac13cd91caaac3ec90b0cf1568247a80e
     dependencies:
     - name: espressif/mqtt
       version: '*'
     - name: espressif/cjson
       version: '*'
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: jsonwrapper
       path: components/jsonwrapper
       version: main
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: nvsstoragemanager
       path: components/nvsstoragemanager
       version: main
@@ -73,23 +73,23 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/mqttwrapper
       type: git
-    version: c0bf254445115317716cd5e8b4ab6560055ba952
+    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
   nvsstoragemanager:
     component_hash: 17abcaed9caf3c8dc23e40baaa180de517980b84cc45c1d668065b7851e58ed2
     dependencies: []
     source:
-      git: git@github.com:mianos/mianesp.git
+      git: https://github.com/mianos/mianesp.git
       path: components/nvsstoragemanager
       type: git
-    version: c0bf254445115317716cd5e8b4ab6560055ba952
+    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
   settingsbase:
-    component_hash: 6605801bc4e427e3d35041e5a2b6c4cad366cfe12171e3f9ac246a77ba8d68ab
+    component_hash: 3469efa0c82d5029469b7a3aa701dbfb3fadf49693094e9d46a14c294717c43a
     dependencies:
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: jsonwrapper
       path: components/jsonwrapper
       version: main
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: nvsstoragemanager
       path: components/nvsstoragemanager
       version: main
@@ -97,45 +97,45 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/settingsbase
       type: git
-    version: c0bf254445115317716cd5e8b4ab6560055ba952
+    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
   webserver:
-    component_hash: a832dec62b5a25987a9a0396d60c5be80dcc7fa36c8b5d9cb3a0d3af2a87675d
+    component_hash: ef135f56b0fe12e057c9c6c2e14095af96ea8c1af5e807d6323cc1e7af704aaf
     dependencies:
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: jsonwrapper
       path: components/jsonwrapper
       version: main
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: nvsstoragemanager
       path: components/nvsstoragemanager
       version: main
     source:
-      git: git@github.com:mianos/mianesp.git
+      git: https://github.com/mianos/mianesp.git
       path: components/webserver
       type: git
-    version: c0bf254445115317716cd5e8b4ab6560055ba952
+    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
   wifimanager:
     component_hash: 251ef4d1dea21d294f8b95bd2eae992928ba53c8ec2d18932642b4c6ef195aea
     dependencies:
     - name: espressif/network_provisioning
       version: ^1.1.0
     source:
-      git: git@github.com:mianos/mianesp.git
+      git: https://github.com/mianos/mianesp.git
       path: components/wifimanager
       type: git
-    version: c0bf254445115317716cd5e8b4ab6560055ba952
+    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
   wifiwebserver:
-    component_hash: 643cedfbfdc462ca0c1700ffe35a7daeb338d5b66fec90bfdd59c60d46235990
+    component_hash: 447f98dc1bb4383d526e21d7d43a3059d3c7f4b06ab8642174e10b309d8fab20
     dependencies:
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: webserver
       path: components/webserver
       version: main
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: wifimanager
       path: components/wifimanager
       version: main
-    - git: git@github.com:mianos/mianesp.git
+    - git: https://github.com/mianos/mianesp.git
       name: jsonwrapper
       path: components/jsonwrapper
       version: main
@@ -143,7 +143,7 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/wifiwebserver
       type: git
-    version: c0bf254445115317716cd5e8b4ab6560055ba952
+    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
 direct_dependencies:
 - espressif/mqtt
 - jsonwrapper
