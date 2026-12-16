@@ -53,7 +53,7 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/jsonwrapper
       type: git
-    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
+    version: 4d2df2873a5d706c624ce5882f1fa91a6cd53ace
   mqttwrapper:
     component_hash: 79ca3fab83dd73affdc3b52fd276757ac13cd91caaac3ec90b0cf1568247a80e
     dependencies:
@@ -73,7 +73,7 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/mqttwrapper
       type: git
-    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
+    version: 4d2df2873a5d706c624ce5882f1fa91a6cd53ace
   nvsstoragemanager:
     component_hash: 17abcaed9caf3c8dc23e40baaa180de517980b84cc45c1d668065b7851e58ed2
     dependencies: []
@@ -81,7 +81,7 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/nvsstoragemanager
       type: git
-    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
+    version: 4d2df2873a5d706c624ce5882f1fa91a6cd53ace
   settingsbase:
     component_hash: 3469efa0c82d5029469b7a3aa701dbfb3fadf49693094e9d46a14c294717c43a
     dependencies:
@@ -97,7 +97,7 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/settingsbase
       type: git
-    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
+    version: 4d2df2873a5d706c624ce5882f1fa91a6cd53ace
   webserver:
     component_hash: ef135f56b0fe12e057c9c6c2e14095af96ea8c1af5e807d6323cc1e7af704aaf
     dependencies:
@@ -113,9 +113,9 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/webserver
       type: git
-    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
+    version: 4d2df2873a5d706c624ce5882f1fa91a6cd53ace
   wifimanager:
-    component_hash: 251ef4d1dea21d294f8b95bd2eae992928ba53c8ec2d18932642b4c6ef195aea
+    component_hash: 46c5c666d44dcd24e0e5bc3ffa4a7e51755f2deb1258983776bdc0b2d0660c3a
     dependencies:
     - name: espressif/network_provisioning
       version: ^1.1.0
@@ -123,7 +123,7 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/wifimanager
       type: git
-    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
+    version: 4d2df2873a5d706c624ce5882f1fa91a6cd53ace
   wifiwebserver:
     component_hash: 447f98dc1bb4383d526e21d7d43a3059d3c7f4b06ab8642174e10b309d8fab20
     dependencies:
@@ -143,7 +143,7 @@ dependencies:
       git: https://github.com/mianos/mianesp.git
       path: components/wifiwebserver
       type: git
-    version: 98e4b970ad4acaa9284258fca5342ea648b49efa
+    version: 4d2df2873a5d706c624ce5882f1fa91a6cd53ace
 direct_dependencies:
 - espressif/mqtt
 - jsonwrapper
