@@ -1,6 +1,6 @@
 # Building
 
-Toolchain: **ESP-IDF v6.0.1**, target `esp32`. `build.sh` and `flash.sh` export
+Toolchain: **ESP-IDF v6.1.1**, target `esp32`. `build.sh` and `flash.sh` export
 `IDF_PATH` per invocation, so no shell rc setup is needed.
 
 ```sh

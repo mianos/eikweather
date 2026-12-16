@@ -1,7 +1,7 @@
 # einkweather
 
 Indoor/outdoor temperature and a forecast on a Lonely Binary ESP32 e-ink board
-(2.13" tri-colour, 250×122, SSD1680). ESP-IDF v6.0.1, target `esp32`.
+(2.13" tri-colour, 250×122, SSD1680). ESP-IDF v6.1.1, target `esp32`.
 
 ```
 ┌─────────────────────────────────────┐
