@@ -26,3 +26,4 @@ tools/preview/preview.dSYM/
 # NOTE: dependencies.lock is deliberately NOT ignored. The mianesp git deps use
 # `version: main`, so committing the lock is what makes builds reproducible;
 # `idf.py update-dependencies` is the explicit opt-in to move forward.
+.defaults.sha
